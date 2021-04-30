@@ -1,0 +1,1 @@
+This project is for data encryption with password protection.
